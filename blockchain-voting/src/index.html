@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Blockchain Voting System</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/web3@1.8.2/dist/web3.min.js"></script>
+  <script src="app.js"></script>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      text-align: center;
+    }
+
+    .container {
+      margin-top: 60px;
+    }
+
+    h1 {
+      font-size: 42px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      margin-top: 30px;
+    }
+
+    button {
+      padding: 12px 25px;
+      margin: 10px;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .main-btn {
+      background: #00c853;
+      color: white;
+      font-size: 18px;
+    }
+
+    .main-btn:hover {
+      background: #00b34a;
+      transform: scale(1.05);
+    }
+
+    .category-btn {
+      background: #ff9800;
+      color: white;
+    }
+
+    .category-btn:hover {
+      background: #e68900;
+    }
+
+    .card {
+      background: white;
+      color: black;
+      width: 280px;
+      margin: 15px auto;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .vote-btn {
+      background: #2196f3;
+      color: white;
+      margin-top: 10px;
+    }
+
+    .vote-btn:hover {
+      background: #758ca3;
+    }
+
+    #candidates {
+      margin-top: 20px;
+    }
+
+    .footer {
+      margin-top: 50px;
+      font-size: 14px;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+
+<body>
+  
+
+  <div class="container">
+    <h1>College Voting System</h1>
+
+    <button class="main-btn" onclick="startVoting()">Start Voting</button>
+
+    <div id="categories" style="display:none;">
+      <h2>Select Category</h2>
+
+      <button class="category-btn" onclick="loadCandidates(1)">General Secretary</button>
+      <button class="category-btn" onclick="loadCandidates(2)">Cultural Secretary</button>
+      <button class="category-btn" onclick="loadCandidates(3)">Sports Secretary</button>
+    </div>
+
+    <div id="candidates"></div>
+
+    <div class="footer">
+      By @kshyankha & M@hee 
+    </div>
+  </div>
+
+</body>
+</html>
